@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="kitty.png" type="image/png">
+    <title>Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e1e2f, #3a3a6a);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        header {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+            padding: 15px 40px;
+            animation: slideDown 1s ease;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        nav img {
+            width: 80px;
+            border-radius: 50%;
+            transition: transform 0.4s ease;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        nav img:hover {
+            transform: scale(1.2) rotate(10deg);
+        }
+
+        /* Main Section */
+        main {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            animation: fadeIn 2s ease;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            animation: glow 2s infinite alternate;
+        }
+
+        p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #ff6b6b;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #ff3b3b;
+            transform: scale(1.1);
+            box-shadow: 0 0 15px #ff6b6b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0,0,0,0.3);
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Animations */
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px #fff;
+            }
+            to {
+                text-shadow: 0 0 25px #ff6b6b;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            nav img {
+                width: 60px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <img src="cat.png" alt="Logo">
+        </nav>
+    </header>
+
+    <main>
+        <h1>Welcome Home 🐾</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Laboriosam temporibus officiis, voluptate nam optio quasi quod harum maxime at nesciunt necessitatibus. <br> Aut, dolore ut? Ullam nulla soluta expedita quo modi explicabo officia consequatur praesentium blanditiis minima cupiditate ut laborum perspiciatis mollitia hic et saepe quod, <br> repudiandae dolorum consectetur quisquam reprehenderit dicta voluptate? <br> Voluptas placeat voluptatibus harum nam consequatur optio voluptatem facilis! <br> Enim aperiam animi nobis, adipisci officiis modi impedit id numquam sequi ipsam itaque consectetur, <br> maiores assumenda fugit quam autem recusandae dolore deserunt facilis, quibusdam soluta dolorem eligendi ducimus ipsa? <br> Praesentium nostrum quaerat necessitatibus quisquam libero nam commodi optio nulla illo quod, temporibus consequuntur saepe eaque rem officia nesciunt et? <br> Id voluptatibus ipsam amet sequi voluptatum natus animi quidem! <br> Consequatur eligendi aperiam voluptatum fugiat quidem?  <br> Aspernatur ab numquam nemo atque quam molestias impedit odio, ducimus nobis neque illo dolor est earum, <br>  eius necessitatibus facilis voluptas quas corporis hic reiciendis cupiditate mollitia, quis placeat. <br> Tenetur alias mollitia, veritatis expedita, adipisci non dolore aut beatae modi ea minima. <br> Quas sapiente dignissimos porro mollitia magni aliquam aperiam voluptas optio in! <br> Non aliquid minus cumque odio aut hic maiores, voluptas laboriosam quas accusantium qui mollitia illo, cupiditate, <br> in ducimus veritatis! Totam error blanditiis ab eveniet fugiat esse minima dignissimos et deserunt veniam iusto, exercitationem odit cum accusantium officiis! <br> Ut asperiores ratione amet odit maxime omnis odio consectetur, ex quos minus a corrupti nobis dignissimos earum eveniet, <br> dicta dolores nulla veritatis voluptates. Architecto libero possimus doloremque, accusantium illo repellendus hic tempora, eaque eveniet dolore odio. <br> Distinctio sit fuga iure, incidunt culpa eius sequi eos soluta consequatur nulla. <br> Earum asperiores dolore enim nesciunt harum ea perspiciatis quibusdam possimus dolor dolorem in, dicta sint atque ab totam exercitationem commodi quaerat pariatur quis, vitae amet accusamus modi dolorum? <br> Aliquid quod doloribus ipsum pariatur doloremque, perspiciatis ex fuga veniam. <br> Reiciendis delectus ex ratione, impedit sapiente praesentium consectetur officiis cum esse soluta similique earum? <br> Necessitatibus, quibusdam repellat! Veritatis deleniti voluptatum repudiandae error quasi debitis voluptatem voluptate eveniet doloribus harum, repellendus, esse porro iure! <br> Cupiditate sed officiis accusantium ullam quam odio.</p>
+        
+        <button onclick="showMessage()">Click Me</button>
+    </main>
+
+    <footer>
+        <p>© 2026 Your Website</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("✨ Welcome! Your UI is now interactive!");
+        }
+    </script>
+
+</body>
+</html>
